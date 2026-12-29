@@ -1,0 +1,4 @@
+.ipynb_check**ints/
+__pycache__/
+.env
+.**nv/
